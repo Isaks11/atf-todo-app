@@ -352,7 +352,7 @@ export default function App() {
             <div className="bg-blue-600 text-white p-2 rounded-xl">
               <ListTodo className="w-6 h-6" />
             </div>
-            <h1 className="text-2xl font-bold text-slate-900">TaskPulse</h1>
+            <h1 className="text-2xl font-bold text-slate-900">DailyTask</h1>
           </div>
 
           <div className="flex rounded-lg bg-slate-100 p-1 mb-6">
